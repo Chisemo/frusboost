@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "frustumboost.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FrustumBoostClientMixin"
+  ]
+}

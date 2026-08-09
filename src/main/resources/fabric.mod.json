@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "frustumboost",
+	"version": "1.0.0",
+	"name": "FrustumBoost",
+	"description": "An aggressive rendering optimization mod that dynamically culls hidden chunks and blocks underneath, heavily expanding hardware thresholds for seamless gameplay.",
+	"authors": [
+		"ArsenicX"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/frustumboost/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"frustumboost.FrustumBoost"
+		],
+		"client": [
+			"frustumboost.client.FrustumBoostClient"
+		]
+	},
+	"mixins": [
+		"frustumboost.mixins.json",
+		{
+			"config": "frustumboost.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
